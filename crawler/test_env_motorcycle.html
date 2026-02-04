@@ -1,0 +1,34 @@
+<div class="infoBox">
+    <a href="#" onclick="imglink('https://www.kimst.co.kr/'); return false;">
+       <h4>
+          <span>킴스트</span>
+          <p>DICE TRUCK</p>
+       </h4>
+       <dl>
+          <dt><img src="/nportal/file/viewImage.do?atch_id=G0W5XMGHO9JX" alt="DICE TRUCK 이미지"></dt>
+          <dd><span>- 승차인원</span>:(기타형) 1인승</dd>
+          <dd><span>- 1회충전주행거리 :</span>(상온) 40.5km (저온) 34.6km</dd>
+          <dd><span>- 배터리 :</span>리튬이온(3.46kWh)</dd>
+          <dd><span>- 국고보조금 :</span>266만원</dd>
+          <dd><span>- 판매사연락처 :</span>1566-8508</dd>
+          <dd><span>- 제조사 :</span>킴스트</dd>
+          <dd><span>- 제조국가 :</span>대한민국</dd>
+          <span class="sr-only">(새 창 열림)</span>
+       </dl>
+    </a>
+</div>
+
+
+div .infoBox 내부에 있는 모든 정보를 크롤링하여 print 출력하기
+1. a 태그 imglink 내부 URL
+2. H4 태그 span 제조사
+3. H4 태그 p 모델명
+4. DL 태그 dt 이미지
+5. DL 태그 dd 승차인원
+6. DL 태그 dd 1회충전주행거리
+7. DL 태그 dd 배터리
+8. DL 태그 dd 국고보조금
+9. DL 태그 dd 판매사연락처
+10. DL 태그 dd 제조사
+11. DL 태그 dd 제조국가
+12. span 태그 sr-only (새 창 열림)

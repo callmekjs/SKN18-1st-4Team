@@ -1,0 +1,55 @@
+# DB / Streamlit 보안
+.streamlit/secret.toml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# 가상환경
+.env
+.venv
+venv/
+ENV/
+
+# IDE / 에디터
+.history/
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 테스트 / 캐시
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+*.log
+
+# 크롤러 테스트 출력 (필요시 주석 해제)
+# crawler/test_*.html
+
+# 대용량 데이터 (로컬에서 로드할 때만 사용하는 경우 주석 해제)
+# data/
+
+# 실수로 포함된 git 폴더
+main/
+
+# 크롤링 결과 파일
+data/subsidy/
+data/Hyundai_Faq/
+data/Kia_Faq/
+data/Env_car
+data/National_Cars/
